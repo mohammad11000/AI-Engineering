@@ -21,7 +21,7 @@ A simple command-line chatbot built with Python. It talks to the `openai/gpt-oss
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/AI-Engineering.git
+git clone https://github.com/mohammad11000/AI-Engineering.git
 cd AI-Engineering
 pipenv install
 ```
@@ -80,6 +80,7 @@ AI-Engineering/
 ├── Pipfile           # Dependencies
 ├── Pipfile.lock      # Locked dependency versions
 ├── .env.example      # Template for environment variables
+├── .gitignore        # Files excluded from version control
 └── README.md
 ```
 
